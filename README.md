@@ -1021,7 +1021,7 @@ const stop = () => streamRef.current?.abort();
 
 Jassie AI is developed and maintained by [Airbin](https://airbin.app).
 
-- **Harmandeep Mand** — [hmand@airbin.app](mailto:hmand@airbin.app)
+- **Harmandeep Mand** — [hmand@pixelfacet.com](mailto:hmand@pixelfacet.com)
 - **Muhammad Hanzla** — [itshanzla@airbin.app](mailto:itshanzla@airbin.app)
 
 Website: [airbin.app](https://airbin.app) | API Docs: [jassie.ai](https://jassie.ai)
